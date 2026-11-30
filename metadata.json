@@ -1,0 +1,6 @@
+{
+  "name": "Shubho Angti Badal · Interactive Ring Ceremony Invite",
+  "description": "An interactive 3D Bengali & English Ring Ceremony and Ashirwad invitation with a 3D wine-velvet book cover, pull-to-reveal golden scroll, event and photo carousels, music, and live customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

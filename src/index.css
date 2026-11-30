@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Playfair Display', 'Hind Siliguri', Georgia, serif;
+    --font-bengali: 'Hind Siliguri', sans-serif;
+    --font-body: 'Montserrat', 'Hind Siliguri', sans-serif;
+    --wine: #6e1f2f;
+    --wine-deep: #4c121e;
+    --gold: #d4af37;
+    --gold-light: #f3e5ab;
+    --ivory: #fdf6f0;
+    --blush: #f7e6e2;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #2b0910;
+    color: #2c1810;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: var(--font-display);
+  }
+
+  .font-bengali {
+    font-family: var(--font-bengali);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(3deg);
+  }
+}
+
+@keyframes swayMarigold {
+  0%, 100% {
+    transform: rotate(-2.5deg);
+  }
+  50% {
+    transform: rotate(2.5deg);
+  }
+}
+
+@keyframes slowZoom {
+  0%, 100% {
+    transform: scale(1.02);
+  }
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+@keyframes shimmerGold {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes fingerPull {
+  0%, 100% {
+    transform: translateY(0px);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateY(18px);
+    opacity: 1;
+  }
+}
+
+@keyframes smoothPageReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.88) translateY(12px);
+    filter: blur(4px);
+  }
+  35% {
+    opacity: 0.35;
+    transform: scale(0.94) translateY(6px);
+    filter: blur(2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0px);
+    filter: blur(0px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-sway {
+  animation: swayMarigold 4.5s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.animate-slow-zoom {
+  animation: slowZoom 18s ease-in-out infinite;
+}
+
+.animate-finger-pull {
+  animation: fingerPull 1.8s ease-in-out infinite;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f7e6a9 0%, #d4af37 45%, #aa801c 80%, #f3e5ab 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.wine-velvet-bg {
+  background: radial-gradient(circle at 35% 25%, #8a283c 0%, #6e1f2f 55%, #46101b 100%);
+}
+
+.parchment-bg {
+  background: linear-gradient(180deg, #fdf8f4 0%, #f8e9e4 35%, #fdf6f0 70%, #f6e3dd 100%);
+}
